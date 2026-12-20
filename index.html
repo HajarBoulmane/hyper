@@ -1,31 +1,50 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fbf9ff">
-  <meta name="description" content="Hajar Boulmane — Software Engineering student at ENSET Mohammedia. Explore my education, professional experience, projects, technical skills and application portfolio.">
-  <title>Hajar Boulmane | Digital Portfolio</title>
 
+  <meta name="theme-color" content="#f5f7fa">
+
+  <meta name="description"
+    content="Hajar Boulmane — Software Engineering student at ENSET Mohammedia. Discover my projects, professional experience, technical skills and academic background.">
+
+  <meta name="author" content="Hajar Boulmane">
+
+  <title>Hajar Boulmane | Software Engineering Portfolio</title>
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
+
 </head>
 
-<body class="dark">
+<body>
 
-  <!-- ================= HEADER ================= -->
+  <!-- =================================================
+       HEADER
+  ================================================== -->
+
   <header class="topbar">
 
-    <a class="brand" href="#home">
+    <a class="brand" href="#home" aria-label="Hajar Boulmane homepage">
+
       <span class="brand-mark">&lt;/&gt;</span>
+
       <span>HAJAR BOULMANE</span>
+
     </a>
 
     <nav class="topnav" aria-label="Main navigation">
+
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
@@ -34,11 +53,17 @@
       <a href="#documents">Documents</a>
       <a href="#videos">Videos</a>
       <a href="#contact">Contact</a>
+
     </nav>
 
-    <button class="theme-toggle" id="themeToggle"
-      aria-label="Toggle color theme" title="Toggle theme">
+    <button
+      class="theme-toggle"
+      id="themeToggle"
+      aria-label="Toggle color theme"
+      title="Toggle theme">
+
       ☼
+
     </button>
 
   </header>
@@ -46,96 +71,167 @@
 
   <main>
 
-    <!-- ================= HERO ================= -->
+    <!-- =================================================
+         HERO
+    ================================================== -->
+
     <section class="hero" id="home">
 
       <div class="hero-layout">
+
+        <!-- LEFT CONTENT -->
 
         <div class="hero-left">
 
           <div class="profile-center">
 
-            <p class="eyebrow">SOFTWARE ENGINEERING STUDENT</p>
+            <p class="eyebrow">
+              SOFTWARE ENGINEERING · GL-SID
+            </p>
 
-            <h1>Hajar <span>Boulmane</span></h1>
+            <h1>
+              Hajar <span>Boulmane</span>
+            </h1>
 
             <p class="hero-subtitle">
               ENSET Mohammedia · Morocco
             </p>
 
             <p class="hero-copy">
-              I build useful digital experiences and explore the
-              intersection of software engineering, distributed
-              systems and applied AI.
+
+              I build useful digital experiences and explore
+              the intersection of software engineering,
+              distributed systems and applied artificial
+              intelligence.
+
             </p>
 
             <div class="hero-actions">
 
               <a class="button button-primary" href="#projects">
-                Explore my work <span>↗</span>
+
+                Explore my work
+                <span>↗</span>
+
               </a>
 
-              <a class="button button-quiet"
+              <a
+                class="button button-quiet"
                 href="assets/HajarBoulmaneResume.pdf"
-                target="_blank" rel="noopener">
-                View my CV <span>↗</span>
+                target="_blank"
+                rel="noopener">
+
+                View my CV
+                <span>↗</span>
+
               </a>
 
             </div>
 
             <div class="availability">
+
               <span class="status-dot"></span>
+
               Seeking a 6-month PFE internship · February 2027
+
             </div>
 
           </div>
 
 
           <!-- QUICK NAVIGATION -->
+
           <div class="hero-links">
 
-            <a class="nav-tile" href="https://hajarboulmane.netlify.app/">
-              <span class="tile-icon">✳</span>
-              <strong>Digital Portfolio</strong>
-              <small>Explore my journey, skills and projects</small>
+            <a class="nav-tile" href="#projects">
+
+              <span class="tile-icon">01</span>
+
+              <strong>Selected Projects</strong>
+
+              <small>
+                Software development and applied AI
+              </small>
+
               <span class="tile-arrow">↗</span>
+
             </a>
+
 
             <a class="nav-tile" href="#experience">
-              <span class="tile-icon">◎</span>
-              <strong>Professional Experience</strong>
-              <small>Discover my internships and professional work</small>
+
+              <span class="tile-icon">02</span>
+
+              <strong>Experience</strong>
+
+              <small>
+                Professional internships and projects
+              </small>
+
               <span class="tile-arrow">↗</span>
+
             </a>
+
 
             <a class="nav-tile" href="#education">
-              <span class="tile-icon">⌂</span>
-              <strong>Academic Background</strong>
-              <small>My engineering degree and education</small>
+
+              <span class="tile-icon">03</span>
+
+              <strong>Education</strong>
+
+              <small>
+                Academic background and specialization
+              </small>
+
               <span class="tile-arrow">↗</span>
+
             </a>
+
 
             <a class="nav-tile" href="#skills">
-              <span class="tile-icon">⌘</span>
+
+              <span class="tile-icon">04</span>
+
               <strong>Technical Skills</strong>
-              <small>Technologies and tools I use</small>
+
+              <small>
+                Technologies, frameworks and tools
+              </small>
+
               <span class="tile-arrow">↗</span>
+
             </a>
+
 
             <a class="nav-tile" href="#documents">
-              <span class="tile-icon">▤</span>
-              <strong>Application Package</strong>
-              <small>Job announcement, CV and cover letter</small>
+
+              <span class="tile-icon">05</span>
+
+              <strong>Application Documents</strong>
+
+              <small>
+                Resume and professional application
+              </small>
+
               <span class="tile-arrow">↗</span>
+
             </a>
 
-            <a class="nav-tile"
-              href="https://www.linkedin.com/in/hajar-boulmane/"
-              target="_blank" rel="noopener">
 
-              <span class="tile-icon">in</span>
-              <strong>LinkedIn Profile</strong>
-              <small>Connect and explore my background</small>
+            <a
+              class="nav-tile"
+              href="https://github.com/HajarBoulmane"
+              target="_blank"
+              rel="noopener">
+
+              <span class="tile-icon">GH</span>
+
+              <strong>GitHub Profile</strong>
+
+              <small>
+                Explore my repositories and code
+              </small>
+
               <span class="tile-arrow">↗</span>
 
             </a>
@@ -145,29 +241,44 @@
         </div>
 
 
-        <!-- HOMEPAGE VIDEO -->
+        <!-- INTRODUCTION VIDEO -->
+
         <aside class="hero-video-wrap">
 
           <div class="hero-video-heading">
 
             <div>
-              <p class="eyebrow">A QUICK INTRODUCTION</p>
-              <h2>Get to know me <span>in 60 seconds.</span></h2>
+
+              <p class="eyebrow">
+                PROFESSIONAL INTRODUCTION
+              </p>
+
+              <h2>
+                An introduction to my
+                <span>professional profile.</span>
+              </h2>
+
             </div>
 
             <span class="video-label">
-              <i></i> VIDEO 01
+              <i></i>
+              VIDEO 01
             </span>
 
           </div>
 
           <div class="intro-video-frame">
 
-            <video class="intro-video"
-              controls playsinline preload="metadata"
+            <video
+              class="intro-video"
+              controls
+              playsinline
+              preload="metadata"
               poster="assets/video-poster.svg">
 
-              <source src="assets/intro.mp4" type="video/mp4">
+              <source
+                src="assets/intro.mp4"
+                type="video/mp4">
 
               Your browser does not support HTML video.
 
@@ -175,65 +286,107 @@
 
           </div>
 
-          <p class="video-hint">
-            PERSONAL INTRODUCTION · WHO I AM · WHAT I DO
-          </p>
+        
 
         </aside>
 
       </div>
 
+
       <a class="scroll-cue" href="#about">
-        <span></span> SCROLL TO EXPLORE
+
+        <span></span>
+
+        EXPLORE MY PORTFOLIO
+
       </a>
 
     </section>
 
 
-    <!-- ================= ABOUT ================= -->
+    <!-- =================================================
+         ABOUT
+    ================================================== -->
+
     <section class="section about-section" id="about">
 
       <div class="section-heading">
-        <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+        <p class="eyebrow">
+          PROFESSIONAL OVERVIEW
+        </p>
 
         <h2>
-          Curious by nature.<br>
-          <span>Engineer in progress.</span>
+          Engineering mindset.<br>
+          <span>Practical development.</span>
         </h2>
+
       </div>
+
 
       <div class="about-card">
 
         <p>
+
           I am a third-year engineering student at
           <strong>ENSET Mohammedia</strong>, specializing in
-          Software Engineering and Distributed Information Systems.
-          My experience combines web application development,
-          backend APIs, containerization and applied AI.
+          Software Engineering and Distributed Information
+          Systems (GL-SID).
+
+          My academic and professional experience combines
+          web application development, backend engineering,
+          distributed architectures and applied artificial
+          intelligence.
+
         </p>
 
+
         <p>
-          I enjoy understanding how systems fit together:
-          from a clean user interface to reliable APIs,
-          data storage and the workflows that bring a project
-          into production.
+
+          I am particularly interested in understanding
+          how complete software systems work, from user
+          interfaces and backend APIs to databases,
+          infrastructure and intelligent applications.
+
+          I enjoy translating technical concepts into
+          practical solutions and continuously improving
+          my engineering skills through hands-on projects.
+
         </p>
+
 
         <div class="fact-row">
 
           <div>
+
             <b>2024–2027</b>
-            <small>Engineering degree</small>
+
+            <small>
+              Engineering degree
+            </small>
+
           </div>
 
+
           <div>
+
             <b>6 months</b>
-            <small>PFE internship sought</small>
+
+            <small>
+              PFE internship sought
+            </small>
+
           </div>
 
+
           <div>
+
             <b>Morocco</b>
-            <small>Based in Marrakech</small>
+
+            <small>
+              Based in Marrakech
+            </small>
+
           </div>
 
         </div>
@@ -243,113 +396,177 @@
     </section>
 
 
-    <!-- ================= PROJECTS ================= -->
+    <!-- =================================================
+         PROJECTS
+    ================================================== -->
+
     <section class="section" id="projects">
 
       <div class="section-heading">
-        <p class="eyebrow">SELECTED WORK</p>
+
+        <p class="eyebrow">
+          SELECTED WORK
+        </p>
 
         <h2>
-          Projects that turn<br>
-          <span>ideas into systems.</span>
+          Projects and <span>technical implementations.</span>
         </h2>
+
+        <p class="section-intro">
+
+          A selection of academic and personal projects
+          demonstrating my experience in software
+          engineering, distributed systems and applied AI.
+
+        </p>
+
       </div>
+
 
       <div class="project-grid">
 
+
         <!-- PROJECT 01 -->
+
         <article class="project-card featured">
 
           <div class="project-top">
-            <span class="project-number">01 / DOCUMENT INTELLIGENCE</span>
-            <span class="project-symbol">✧</span>
+
+            <span class="project-number">
+              01 / DOCUMENT INTELLIGENCE
+            </span>
+
+            <span class="project-symbol">01</span>
+
           </div>
 
           <h3>ComplianceIQ</h3>
 
           <p class="project-lead">
-            A document analysis platform for reviewing PDF
-            contracts and identifying missing clauses and
+
+            An intelligent document analysis platform
+            designed to review PDF contracts and identify
+            missing clauses, regulatory references and
             potential compliance risks.
+
           </p>
 
           <p class="project-detail">
-            Built an interface with React and TypeScript,
-            a REST API with Node.js and Express, and a RAG
-            pipeline using embeddings, ChromaDB and Groq.
+
+            Developed a React and TypeScript interface,
+            a REST API using Node.js and Express, and a
+            custom Retrieval-Augmented Generation pipeline
+            using embeddings, ChromaDB and Groq.
+
             PostgreSQL and Docker Compose support the
-            application workflow.
+            application's data and deployment environment.
+
           </p>
 
           <div class="tags">
+
             <span>React</span>
             <span>TypeScript</span>
             <span>Node.js</span>
+            <span>Express</span>
             <span>RAG</span>
             <span>ChromaDB</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+
           </div>
 
         </article>
 
 
         <!-- PROJECT 02 -->
+
         <article class="project-card">
 
           <div class="project-top">
-            <span class="project-number">02 / DISTRIBUTED SYSTEMS</span>
-            <span class="project-symbol">⌘</span>
+
+            <span class="project-number">
+              02 / DISTRIBUTED SYSTEMS
+            </span>
+
+            <span class="project-symbol">02</span>
+
           </div>
 
           <h3>Digital Banking</h3>
 
           <p class="project-lead">
-            A distributed banking application organized
-            around Spring Boot microservices and an
-            Angular interface.
+
+            A distributed banking application exploring
+            microservices architecture and independent
+            service communication.
+
           </p>
 
           <p class="project-detail">
-            Explored service discovery with Eureka,
-            API Gateway routing, inter-service communication
-            with OpenFeign and resilience patterns.
+
+            Implemented banking service workflows using
+            Spring Boot, with service discovery, API Gateway
+            routing, inter-service communication and
+            resilience patterns.
+
           </p>
 
           <div class="tags">
+
             <span>Java</span>
             <span>Spring Boot</span>
             <span>Angular</span>
             <span>Microservices</span>
+            <span>OpenFeign</span>
+            <span>Eureka</span>
+
           </div>
 
         </article>
 
 
         <!-- PROJECT 03 -->
+
         <article class="project-card">
 
           <div class="project-top">
-            <span class="project-number">03 / CYBERSECURITY & ML</span>
-            <span class="project-symbol">⌁</span>
+
+            <span class="project-number">
+              03 / CYBERSECURITY & ML
+            </span>
+
+            <span class="project-symbol">03</span>
+
           </div>
 
           <h3>Intelligent Honeypot</h3>
 
           <p class="project-lead">
-            A log-analysis and anomaly-detection pipeline
-            for honeypot activity.
+
+            A security monitoring and anomaly detection
+            pipeline designed to analyze honeypot activity.
+
           </p>
 
           <p class="project-detail">
+
             Worked with Cowrie and Dionaea logs, Python
-            and Isolation Forest, with log monitoring
-            through Elasticsearch and Kibana.
+            and Isolation Forest for suspicious activity
+            detection, alongside Elasticsearch and
+            Kibana for log monitoring.
+
           </p>
 
           <div class="tags">
+
             <span>Python</span>
             <span>Isolation Forest</span>
+            <span>Cowrie</span>
             <span>Docker</span>
-            <span>ELK</span>
+            <span>Elasticsearch</span>
+            <span>Kibana</span>
+
           </div>
 
         </article>
@@ -359,25 +576,37 @@
     </section>
 
 
-    <!-- ================= PROFESSIONAL EXPERIENCE ================= -->
+    <!-- =================================================
+         PROFESSIONAL EXPERIENCE
+    ================================================== -->
+
     <section class="section" id="experience">
 
       <div class="section-heading">
-        <p class="eyebrow">PROFESSIONAL BACKGROUND</p>
+
+        <p class="eyebrow">
+          PROFESSIONAL BACKGROUND
+        </p>
 
         <h2>
-          Where I have <span>worked.</span>
+          Professional <span>experience.</span>
         </h2>
 
         <p class="section-intro">
+
           Practical experience gained through professional
           internships and software development projects.
+
         </p>
+
       </div>
+
 
       <div class="timeline">
 
+
         <!-- ONESTCOM -->
+
         <article class="timeline-item">
 
           <div class="timeline-date">
@@ -386,13 +615,19 @@
 
           <div class="timeline-content">
 
-            <h3>Web Development Intern · ONESTCOM</h3>
+            <h3>
+              Web Development Intern · ONESTCOM
+            </h3>
 
             <p>
+
               Contributed to ComplianceIQ, a PDF contract
-              analysis platform. Developed frontend and
-              backend features and worked with a RAG pipeline,
-              PostgreSQL, Docker Compose and GitHub Actions.
+              analysis platform.
+
+              Developed frontend and backend features and
+              worked with a custom RAG pipeline, PostgreSQL,
+              Docker Compose and GitHub Actions.
+
             </p>
 
           </div>
@@ -401,6 +636,7 @@
 
 
         <!-- EYSI -->
+
         <article class="timeline-item">
 
           <div class="timeline-date">
@@ -409,12 +645,18 @@
 
           <div class="timeline-content">
 
-            <h3>Web Development Intern · EYSI</h3>
+            <h3>
+              Web Development Intern · EYSI
+            </h3>
 
             <p>
-              Worked in a pair on SyndicAPP, a condominium
-              management web application using Laravel,
-              PHP, MySQL, JavaScript and Bootstrap.
+
+              Worked collaboratively on SyndicAPP,
+              a condominium management web application.
+
+              Contributed to application development using
+              Laravel, PHP, MySQL, JavaScript and Bootstrap.
+
             </p>
 
           </div>
@@ -426,27 +668,37 @@
     </section>
 
 
-    <!-- ================= EDUCATION ================= -->
+    <!-- =================================================
+         EDUCATION
+    ================================================== -->
+
     <section class="section" id="education">
 
       <div class="section-heading">
 
-        <p class="eyebrow">ACADEMIC BACKGROUND</p>
+        <p class="eyebrow">
+          ACADEMIC BACKGROUND
+        </p>
 
         <h2>
-          Education & <span>learning.</span>
+          Education & <span>qualifications.</span>
         </h2>
 
         <p class="section-intro">
-          My academic journey in software development
-          and computer engineering.
+
+          My academic journey in software development,
+          information systems and computer engineering.
+
         </p>
 
       </div>
 
+
       <div class="timeline">
 
-        <!-- ENGINEERING -->
+
+        <!-- ENGINEERING DEGREE -->
+
         <article class="timeline-item">
 
           <div class="timeline-date">
@@ -460,10 +712,13 @@
             </h3>
 
             <p>
+
               Génie Logiciel et Systèmes Informatiques
               Distribués (GL-SID).
+
               Specialization in Software Engineering
               and Distributed Information Systems.
+
             </p>
 
           </div>
@@ -472,6 +727,7 @@
 
 
         <!-- BTS -->
+
         <article class="timeline-item">
 
           <div class="timeline-date">
@@ -485,7 +741,9 @@
             </h3>
 
             <p>
+
               Développement des Systèmes d'Information.
+
             </p>
 
           </div>
@@ -497,20 +755,36 @@
     </section>
 
 
-    <!-- ================= TECHNICAL SKILLS ================= -->
+    <!-- =================================================
+         TECHNICAL SKILLS
+    ================================================== -->
+
     <section class="section" id="skills">
 
       <div class="section-heading">
 
-        <p class="eyebrow">MY TOOLKIT</p>
+        <p class="eyebrow">
+          TECHNICAL EXPERTISE
+        </p>
 
         <h2>
-          Technologies I <span>work with.</span>
+          Technologies and <span>tools.</span>
         </h2>
+
+        <p class="section-intro">
+
+          Technologies and development tools used
+          throughout my academic and professional projects.
+
+        </p>
 
       </div>
 
+
       <div class="skills-grid">
+
+
+        <!-- FRONTEND -->
 
         <div class="skill-card">
 
@@ -519,12 +793,16 @@
           <h3>Frontend Development</h3>
 
           <p>
+
             Angular · React · TypeScript · JavaScript ·
             HTML · CSS · Tailwind CSS
+
           </p>
 
         </div>
 
+
+        <!-- BACKEND -->
 
         <div class="skill-card">
 
@@ -533,26 +811,34 @@
           <h3>Backend & APIs</h3>
 
           <p>
+
             Java · Spring Boot · Node.js · Express ·
             REST APIs · Microservices
+
           </p>
 
         </div>
 
+
+        <!-- AI -->
 
         <div class="skill-card">
 
           <span class="skill-icon">03</span>
 
-          <h3>Data & Artificial Intelligence</h3>
+          <h3>AI & Data</h3>
 
           <p>
+
             Python · Machine Learning · RAG ·
             Embeddings · ChromaDB
+
           </p>
 
         </div>
 
+
+        <!-- DATABASES -->
 
         <div class="skill-card">
 
@@ -561,11 +847,16 @@
           <h3>Databases</h3>
 
           <p>
-            PostgreSQL · MySQL · Relational Databases · SQL
+
+            PostgreSQL · MySQL · SQL ·
+            Relational Database Design
+
           </p>
 
         </div>
 
+
+        <!-- DEVOPS -->
 
         <div class="skill-card">
 
@@ -574,11 +865,15 @@
           <h3>DevOps & Systems</h3>
 
           <p>
+
             Docker · Docker Compose · Linux · AWS EC2
+
           </p>
 
         </div>
 
+
+        <!-- TOOLS -->
 
         <div class="skill-card">
 
@@ -587,7 +882,10 @@
           <h3>Development Tools</h3>
 
           <p>
-            Git · GitHub · GitHub Actions · Postman · VS Code
+
+            Git · GitHub · GitHub Actions ·
+            Postman · VS Code
+
           </p>
 
         </div>
@@ -597,21 +895,28 @@
     </section>
 
 
-    <!-- ================= APPLICATION DOCUMENTS ================= -->
+    <!-- =================================================
+         APPLICATION DOCUMENTS
+    ================================================== -->
+
     <section class="section" id="documents">
 
       <div class="section-heading">
 
-        <p class="eyebrow">PROFESSIONAL APPLICATION</p>
+        <p class="eyebrow">
+          PROFESSIONAL APPLICATION
+        </p>
 
         <h2>
-          My application <span>package.</span>
+          Application <span>documents.</span>
         </h2>
 
         <p class="section-intro">
-          A selection of professional application documents,
-          including a job announcement, resume and customised
-          cover letter.
+
+          Supporting documents presenting my professional
+          profile and application for the selected
+          internship opportunity.
+
         </p>
 
       </div>
@@ -621,6 +926,7 @@
 
 
         <!-- JOB ANNOUNCEMENT -->
+
         <article class="project-card">
 
           <div class="project-top">
@@ -629,20 +935,24 @@
               01 / JOB ANNOUNCEMENT
             </span>
 
-            <span class="project-symbol">↗</span>
+            <span class="project-symbol">01</span>
 
           </div>
 
           <h3>Internship Opportunity</h3>
 
           <p class="project-lead">
+
             The job announcement selected as the basis
             for my professional application.
+
           </p>
 
-          <a class="button button-primary"
+          <a
+            class="button button-primary"
             href="assets/application.pdf"
-            target="_blank" rel="noopener">
+            target="_blank"
+            rel="noopener">
 
             View announcement ↗
 
@@ -652,6 +962,7 @@
 
 
         <!-- RESUME -->
+
         <article class="project-card">
 
           <div class="project-top">
@@ -660,21 +971,25 @@
               02 / RESUME
             </span>
 
-            <span class="project-symbol">▤</span>
+            <span class="project-symbol">02</span>
 
           </div>
 
           <h3>Professional Resume</h3>
 
           <p class="project-lead">
+
             My CV presenting my academic background,
-            technical skills, projects and professional
-            experience.
+            technical skills, selected projects
+            and professional experience.
+
           </p>
 
-          <a class="button button-primary"
+          <a
+            class="button button-primary"
             href="assets/HajarBoulmaneResume.pdf"
-            target="_blank" rel="noopener">
+            target="_blank"
+            rel="noopener">
 
             View my CV ↗
 
@@ -684,6 +999,7 @@
 
 
         <!-- COVER LETTER -->
+
         <article class="project-card">
 
           <div class="project-top">
@@ -692,20 +1008,24 @@
               03 / COVER LETTER
             </span>
 
-            <span class="project-symbol">✉</span>
+            <span class="project-symbol">03</span>
 
           </div>
 
-          <h3>Tailored Cover Letter</h3>
+          <h3>Cover Letter</h3>
 
           <p class="project-lead">
-            A customised cover letter addressing the
+
+            A tailored cover letter addressing the
             selected internship opportunity.
+
           </p>
 
-          <a class="button button-primary"
+          <a
+            class="button button-primary"
             href="assets/cover-letter-idemia.pdf"
-            target="_blank" rel="noopener">
+            target="_blank"
+            rel="noopener">
 
             View cover letter ↗
 
@@ -713,28 +1033,33 @@
 
         </article>
 
-
       </div>
 
     </section>
 
 
-    <!-- ================= VIDEOS ================= -->
+    <!-- =================================================
+         VIDEO PRESENTATIONS
+    ================================================== -->
+
     <section class="section video-section" id="videos">
 
       <div class="section-heading">
 
-        <p class="eyebrow">WATCH & DISCOVER</p>
+        <p class="eyebrow">
+          PRESENTATION & DEMONSTRATIONS
+        </p>
 
         <h2>
-          More than words.<br>
-          <span>See what I can do.</span>
+          A closer look at <span>my work.</span>
         </h2>
 
         <p class="section-intro">
-          Three short videos to introduce my profile,
-          explain my experience and demonstrate
-          selected projects.
+
+          Three short presentations introducing my
+          professional profile, technical background
+          and selected project.
+
         </p>
 
       </div>
@@ -744,20 +1069,31 @@
 
 
         <!-- VIDEO 01 -->
-      
 
-      
+       
+
+        <!-- VIDEO 02 -->
+
+       
 
 
         <!-- VIDEO 03 -->
+
         <article class="video-card">
 
           <div class="video-frame">
 
-            <video controls playsinline preload="metadata"
+            <video
+              controls
+              playsinline
+              preload="metadata"
               poster="assets/video-poster.svg">
 
-              <source src="assets/project.mp4" type="video/mp4">
+              <source
+                src="assets/project.mp4"
+                type="video/mp4">
+
+              Your browser does not support HTML video.
 
             </video>
 
@@ -765,16 +1101,19 @@
 
           <div class="video-card-copy">
 
-            <span class="video-index">VIDEO 03</span>
+            <span class="video-index">
+              VIDEO 03
+            </span>
 
             <h3>Project Showcase</h3>
 
             <p>
-              A short demonstration of my project ComplianceIQ,
-              decisions and technologies.
-            </p>
 
-      
+              A demonstration of ComplianceIQ,
+              its architecture, implementation choices
+              and technologies.
+
+            </p>
 
           </div>
 
@@ -786,33 +1125,48 @@
     </section>
 
 
-    <!-- ================= CAREER ================= -->
+    <!-- =================================================
+         CAREER OBJECTIVES
+    ================================================== -->
+
     <section class="section career-section" id="career">
 
       <div class="career-card">
 
         <div>
 
-          <p class="eyebrow">NEXT CHAPTER</p>
+          <p class="eyebrow">
+            NEXT PROFESSIONAL STEP
+          </p>
 
           <h2>
-            Ready to learn,<br>
-            <span>contribute and grow.</span>
+
+            Ready to contribute,<br>
+            <span>learn and grow.</span>
+
           </h2>
 
           <p>
+
             I am looking for a six-month end-of-studies
-            internship (PFE) starting in February 2027,
-            where I can contribute to software development
-            projects and continue growing as an engineer.
+            internship (PFE) starting in February 2027.
+
+            I am eager to contribute to challenging
+            software engineering projects, collaborate
+            with experienced teams and further develop
+            my technical skills.
+
           </p>
 
         </div>
 
-        <a class="button button-primary"
+
+        <a
+          class="button button-primary"
           href="mailto:hajarboulmane03@gmail.com?subject=PFE%20Internship%20Opportunity">
 
-          Let's connect <span>↗</span>
+          Get in touch
+          <span>↗</span>
 
         </a>
 
@@ -823,7 +1177,10 @@
   </main>
 
 
-  <!-- ================= FOOTER ================= -->
+  <!-- =================================================
+       FOOTER
+  ================================================== -->
+
   <footer id="contact">
 
     <div>
@@ -831,6 +1188,7 @@
       <a class="brand" href="#home">
 
         <span class="brand-mark">&lt;/&gt;</span>
+
         <span>HAJAR BOULMANE</span>
 
       </a>
@@ -848,18 +1206,31 @@
         Email
       </a>
 
-      <a href="https://www.linkedin.com/in/hajar-boulmane/"
-        target="_blank" rel="noopener">
+      <a
+        href="https://www.linkedin.com/in/hajar-boulmane/"
+        target="_blank"
+        rel="noopener">
+
         LinkedIn
+
       </a>
 
-      <a href="assets/HajarBoulmaneResume.pdf"
-        target="_blank" rel="noopener">
+      <a
+        href="https://github.com/HajarBoulmane"
+        target="_blank"
+        rel="noopener">
+
+        GitHub
+
+      </a>
+
+      <a
+        href="assets/HajarBoulmaneResume.pdf"
+        target="_blank"
+        rel="noopener">
+
         CV PDF
-      </a>
 
-      <a href="#documents">
-        Application Documents
       </a>
 
       <a href="#home">
@@ -870,13 +1241,19 @@
 
 
     <small>
-      © <span id="year"></span> Hajar Boulmane. Designed with care.
+
+      © <span id="year"></span> Hajar Boulmane.
+      All rights reserved.
+
     </small>
 
   </footer>
 
 
+  <!-- JAVASCRIPT -->
+
   <script src="script.js"></script>
 
 </body>
+
 </html>
